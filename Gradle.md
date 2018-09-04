@@ -1,14 +1,13 @@
-1. Add it in your root build.gradle at the end of repositories:
-
-	allprojects {
+### Add following dependency to your app module build.gradle file:
+`allprojects {
 		repositories {
-			...
-			maven { url 'https://jitpack.io' }
+			### maven { url 'https://jitpack.io' }
 		}
 	}
-
-2. Add the dependency
-
-	dependencies {
+`
+`
+dependencies {
 	        implementation 'com.github.LovePious:UpDemo:0.1'
 	}
+`
+
